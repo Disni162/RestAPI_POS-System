@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>POS Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            height: 100vh;
+
+            background: linear-gradient(135deg, #a4a8d1, #e3b6c4);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+
+        .dashboard {
+            backdrop-filter: blur(20px);
+            background: rgba(255,255,255,0.12);
+            border-radius: 20px;
+            padding: 50px 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            text-align:center;
+        }
+
+        h1 {
+            color:white;
+            font-weight:700;
+            letter-spacing:2px;
+            margin-bottom:40px;
+        }
+
+        /* Buttons Container */
+        .nav-container {
+            display:flex;
+            gap:30px;
+        }
+
+        /* Button Style */
+        .nav-btn {
+            width:170px;
+            padding:25px;
+            border-radius:15px;
+            font-size:18px;
+            font-weight:600;
+            text-decoration:none;
+            color:white;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            transition:0.35s;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Individual Colors */
+        .btn-cus { background: linear-gradient(135deg,#00b09b,#96c93d); }
+        .btn-item { background: linear-gradient(135deg,#396afc,#2948ff); }
+        .btn-order { background: linear-gradient(135deg,#834d9b,#d04ed6); }
+
+        /* Hover Effects */
+        .nav-btn:hover {
+            transform: translateY(-8px) scale(1.07);
+            box-shadow:0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        /* Small label */
+        .nav-btn span {
+            font-size:13px;
+            opacity:0.8;
+            margin-top:5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1>POS DASHBOARD</h1>
+
+    <div class="nav-container">
+
+        <a href="page/customer.html" class="nav-btn btn-cus">
+            Customer
+            <span>Manage Clients</span>
+        </a>
+
+        <a href="page/item.html" class="nav-btn btn-item">
+            Items
+            <span>Manage Inventory</span>
+        </a>
+
+        <a href="page/place-order.html" class="nav-btn btn-order">
+            Orders
+            <span>Create Sales</span>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
